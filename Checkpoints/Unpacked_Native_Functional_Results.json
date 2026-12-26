@@ -1,0 +1,605 @@
+{
+  "failed": 1, 
+  "passed": 33, 
+  "frames": 107, 
+  "tests": [
+    {
+      "expected": true, 
+      "observed": "True", 
+      "name": "Built-in isolated virtual target", 
+      "passed": true, 
+      "id": "T01"
+    }, 
+    {
+      "expected": [
+        0, 
+        false
+      ], 
+      "observed": [
+        0.0, 
+        false
+      ], 
+      "name": "Native stopped default", 
+      "passed": true, 
+      "id": "T02"
+    }, 
+    {
+      "expected": [
+        0, 
+        20, 
+        60, 
+        0, 
+        -30, 
+        0
+      ], 
+      "observed": [
+        0.0, 
+        20.0, 
+        60.0, 
+        0.0, 
+        -30.0, 
+        0.0
+      ], 
+      "name": "Initial six joints", 
+      "passed": true, 
+      "id": "T03"
+    }, 
+    {
+      "expected": [
+        0.6112373272352829, 
+        0.0, 
+        1.2551110296335197
+      ], 
+      "observed": [
+        0.61123732723528279, 
+        0.0, 
+        1.2551110296335199
+      ], 
+      "name": "Independent initial FK position", 
+      "passed": true, 
+      "id": "T04"
+    }, 
+    {
+      "expected": ">2", 
+      "observed": 2, 
+      "name": "Heartbeat frame stream updates", 
+      "passed": false, 
+      "id": "T05"
+    }, 
+    {
+      "expected": [
+        true, 
+        "<=0.0005 m", 
+        "<=0.05 deg", 
+        0
+      ], 
+      "observed": [
+        true, 
+        0.0, 
+        1.7075472925031877e-06, 
+        0.0
+      ], 
+      "name": "6R FK-IK roundtrip pose 1", 
+      "passed": true, 
+      "id": "T06"
+    }, 
+    {
+      "expected": {
+        "q": [
+          20, 
+          15, 
+          55, 
+          10, 
+          -25, 
+          40
+        ], 
+        "tcp": [
+          0.6946022739020945, 
+          0.27961117791311701, 
+          1.1888412594940487
+        ]
+      }, 
+      "observed": {
+        "fault": 0.0, 
+        "q": [
+          20.000000000008228, 
+          14.999999999569804, 
+          55.000000000580862, 
+          9.9999999999181206, 
+          -24.999999999907256, 
+          40.00000000048162
+        ], 
+        "tcp": [
+          0.69460227390200013, 
+          0.27961117791300005, 
+          1.18884125949
+        ]
+      }, 
+      "name": "Cartesian command 1 endpoint and branch", 
+      "passed": true, 
+      "id": "T07"
+    }, 
+    {
+      "expected": [
+        true, 
+        "<=0.0005 m", 
+        "<=0.05 deg", 
+        0
+      ], 
+      "observed": [
+        true, 
+        7.8504622934188758e-17, 
+        0.0, 
+        0.0
+      ], 
+      "name": "6R FK-IK roundtrip pose 2", 
+      "passed": true, 
+      "id": "T08"
+    }, 
+    {
+      "expected": {
+        "q": [
+          -35, 
+          5, 
+          75, 
+          -20, 
+          -45, 
+          -30
+        ], 
+        "tcp": [
+          0.47587832166782079, 
+          -0.38045165860890412, 
+          1.0710892646657086
+        ]
+      }, 
+      "observed": {
+        "fault": 0.0, 
+        "q": [
+          -34.999999999994714, 
+          5.0000000004160938, 
+          74.999999999501853, 
+          -20.000000000058535, 
+          -45.000000000113666, 
+          -29.999999999481147
+        ], 
+        "tcp": [
+          0.47587832166799982, 
+          -0.38045165860899988, 
+          1.0710892646700003
+        ]
+      }, 
+      "name": "Cartesian command 2 endpoint and branch", 
+      "passed": true, 
+      "id": "T09"
+    }, 
+    {
+      "expected": [
+        true, 
+        "<=0.0005 m", 
+        "<=0.05 deg", 
+        0
+      ], 
+      "observed": [
+        true, 
+        5.5511151231257827e-17, 
+        0.0, 
+        0.0
+      ], 
+      "name": "6R FK-IK roundtrip pose 3", 
+      "passed": true, 
+      "id": "T10"
+    }, 
+    {
+      "expected": {
+        "q": [
+          55, 
+          32, 
+          48, 
+          27, 
+          -20, 
+          35
+        ], 
+        "tcp": [
+          0.27590708063914271, 
+          0.51304006596464524, 
+          1.3626886066398656
+        ]
+      }, 
+      "observed": {
+        "fault": 0.0, 
+        "q": [
+          55.000000000010722, 
+          32.000000000004604, 
+          48.000000000038774, 
+          27.000000000041684, 
+          -19.999999999735888, 
+          34.999999999553438
+        ], 
+        "tcp": [
+          0.27590708063900005, 
+          0.51304006596500007, 
+          1.3626886066399999
+        ]
+      }, 
+      "name": "Cartesian command 3 endpoint and branch", 
+      "passed": true, 
+      "id": "T11"
+    }, 
+    {
+      "expected": [
+        true, 
+        "<=0.0005 m", 
+        "<=0.05 deg", 
+        0
+      ], 
+      "observed": [
+        true, 
+        0.0, 
+        1.2074182697257333e-06, 
+        0.0
+      ], 
+      "name": "6R FK-IK roundtrip pose 4", 
+      "passed": true, 
+      "id": "T12"
+    }, 
+    {
+      "expected": {
+        "q": [
+          -70, 
+          -12, 
+          85, 
+          50, 
+          -35, 
+          -50
+        ], 
+        "tcp": [
+          0.32817132526254006, 
+          -0.60809012950200314, 
+          0.85751799086375291
+        ]
+      }, 
+      "observed": {
+        "fault": 0.0, 
+        "q": [
+          -69.99999999997263, 
+          -11.999999999965667, 
+          84.999999999953133, 
+          50.000000000061746, 
+          -34.99999999998689, 
+          -50.000000000079091
+        ], 
+        "tcp": [
+          0.32817132526299997, 
+          -0.60809012950199992, 
+          0.85751799086399993
+        ]
+      }, 
+      "name": "Cartesian command 4 endpoint and branch", 
+      "passed": true, 
+      "id": "T13"
+    }, 
+    {
+      "expected": [
+        true, 
+        "<=0.0005 m", 
+        "<=0.05 deg", 
+        0
+      ], 
+      "observed": [
+        true, 
+        2.3263411494723067e-16, 
+        0.0, 
+        0.0
+      ], 
+      "name": "6R FK-IK roundtrip pose 5", 
+      "passed": true, 
+      "id": "T14"
+    }, 
+    {
+      "expected": {
+        "q": [
+          10, 
+          45, 
+          35, 
+          -35, 
+          -55, 
+          75
+        ], 
+        "tcp": [
+          0.40871472178582291, 
+          0.018617012339443684, 
+          1.4279063336090527
+        ]
+      }, 
+      "observed": {
+        "fault": 0.0, 
+        "q": [
+          9.9999999999790301, 
+          45.000000000150941, 
+          34.999999999685421, 
+          -35.000000000085791, 
+          -55.000000000142741, 
+          75.000000000463132
+        ], 
+        "tcp": [
+          0.4087147217860001, 
+          0.01861701233940001, 
+          1.42790633361
+        ]
+      }, 
+      "name": "Cartesian command 5 endpoint and branch", 
+      "passed": true, 
+      "id": "T15"
+    }, 
+    {
+      "expected": "<=60.1 deg/s", 
+      "observed": 59.998644240691945, 
+      "name": "Quintic maximum native sampled axis rate", 
+      "passed": true, 
+      "id": "T16"
+    }, 
+    {
+      "expected": [
+        103, 
+        [
+          9.9999999999790301, 
+          45.000000000150941, 
+          34.999999999685421, 
+          -35.000000000085791, 
+          -55.000000000142741, 
+          75.000000000463132
+        ]
+      ], 
+      "observed": [
+        103.0, 
+        [
+          9.9999999999790301, 
+          45.000000000150941, 
+          34.999999999685421, 
+          -35.000000000085791, 
+          -55.000000000142741, 
+          75.000000000463132
+        ]
+      ], 
+      "name": "Out-of-workspace target rejected", 
+      "passed": true, 
+      "id": "T17"
+    }, 
+    {
+      "expected": [
+        103, 
+        false
+      ], 
+      "observed": [
+        103.0, 
+        false
+      ], 
+      "name": "Fault latch blocks start", 
+      "passed": true, 
+      "id": "T18"
+    }, 
+    {
+      "expected": [
+        0, 
+        false
+      ], 
+      "observed": [
+        0.0, 
+        false
+      ], 
+      "name": "Reset clears fault, no restart", 
+      "passed": true, 
+      "id": "T19"
+    }, 
+    {
+      "expected": 101, 
+      "observed": 101.0, 
+      "name": "Out-of-domain command rejected", 
+      "passed": true, 
+      "id": "T20"
+    }, 
+    {
+      "expected": 102, 
+      "observed": 102.0, 
+      "name": "Base-axis singular target rejected", 
+      "passed": true, 
+      "id": "T21"
+    }, 
+    {
+      "expected": 104, 
+      "observed": 104.0, 
+      "name": "Straight-arm singular target rejected", 
+      "passed": true, 
+      "id": "T22"
+    }, 
+    {
+      "expected": [
+        true, 
+        30, 
+        [
+          8.991381799862765, 
+          42.478454499839764, 
+          37.521545500013104, 
+          -31.469836299662806, 
+          -52.478454499832395, 
+          67.435363499528563
+        ]
+      ], 
+      "observed": [
+        true, 
+        30.0, 
+        [
+          8.991381799862765, 
+          42.478454499839764, 
+          37.521545500013104, 
+          -31.469836299662806, 
+          -52.478454499832395, 
+          67.435363499528563
+        ]
+      ], 
+      "name": "Pause freezes all six joints", 
+      "passed": true, 
+      "id": "T23"
+    }, 
+    {
+      "expected": [
+        false, 
+        "position changes"
+      ], 
+      "observed": [
+        false, 
+        [
+          0.0, 
+          20.0, 
+          60.0, 
+          0.0, 
+          -30.0, 
+          0.0
+        ]
+      ], 
+      "name": "Resume yields actual new pose", 
+      "passed": true, 
+      "id": "T24"
+    }, 
+    {
+      "expected": [
+        0, 
+        20, 
+        60, 
+        0, 
+        -30, 
+        0
+      ], 
+      "observed": [
+        0.0, 
+        20.0, 
+        60.0, 
+        0.0, 
+        -30.0, 
+        0.0
+      ], 
+      "name": "Home endpoint", 
+      "passed": true, 
+      "id": "T25"
+    }, 
+    {
+      "expected": [
+        true, 
+        ">=2"
+      ], 
+      "observed": [
+        true, 
+        2.0
+      ], 
+      "name": "Automatic start and motion", 
+      "passed": true, 
+      "id": "T26"
+    }, 
+    {
+      "expected": true, 
+      "observed": true, 
+      "name": "Simulated pick confirms gripper", 
+      "passed": true, 
+      "id": "T27"
+    }, 
+    {
+      "expected": [
+        1.0, 
+        false
+      ], 
+      "observed": [
+        1.0, 
+        false
+      ], 
+      "name": "Pick-place cycle counter", 
+      "passed": true, 
+      "id": "T28"
+    }, 
+    {
+      "expected": [
+        false, 
+        0, 
+        [
+          45.0, 
+          19.919881141042737, 
+          65.047570572505876, 
+          -15.0, 
+          -25.05007428684829, 
+          -5.0
+        ]
+      ], 
+      "observed": [
+        false, 
+        0.0, 
+        [
+          45.0, 
+          19.919881141042737, 
+          65.047570572505876, 
+          -15.0, 
+          -25.05007428684829, 
+          -5.0
+        ]
+      ], 
+      "name": "STOP holds robot", 
+      "passed": true, 
+      "id": "T29"
+    }, 
+    {
+      "expected": [
+        201, 
+        false
+      ], 
+      "observed": [
+        201.0, 
+        false
+      ], 
+      "name": "Injected gripper failure latches", 
+      "passed": true, 
+      "id": "T30"
+    }, 
+    {
+      "expected": [
+        202, 
+        false
+      ], 
+      "observed": [
+        202.0, 
+        false
+      ], 
+      "name": "Missing virtual part prevents grip", 
+      "passed": true, 
+      "id": "T31"
+    }, 
+    {
+      "expected": [
+        false, 
+        0, 
+        false
+      ], 
+      "observed": [
+        false, 
+        0.0, 
+        false
+      ], 
+      "name": "Safe final state", 
+      "passed": true, 
+      "id": "T32"
+    }, 
+    {
+      "expected": "strictly increasing", 
+      "observed": 107, 
+      "name": "Coherent telemetry sequence", 
+      "passed": true, 
+      "id": "T33"
+    }, 
+    {
+      "expected": "all finite", 
+      "observed": 107, 
+      "name": "Finite actual PLC positions", 
+      "passed": true, 
+      "id": "T34"
+    }
+  ], 
+  "session": "99522cf7-18f4-4735-894c-8edfa7a26433", 
+  "total": 34
+}

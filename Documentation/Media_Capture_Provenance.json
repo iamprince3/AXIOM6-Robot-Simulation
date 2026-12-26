@@ -1,0 +1,17 @@
+{
+  "actual_native_frames": 186,
+  "actual_blender_screenshots": 127,
+  "all_fresh": true,
+  "distinct_captured_sequences": 123,
+  "wall_seconds": 33.116421400000036,
+  "native_log": "Native STOPPED and logged out",
+  "screenshots": {
+    "AXIOM6_NATIVE_HMI_Design.png": "e81b1a5aa3d52494baaa2aa42b08936597a7867a946bed22c1213cc0223ee9b2",
+    "AXIOM6_NATIVE_HMI_Live.png": "9a4024303fdac230e51db281812ee047bedf694ccae949af10adc9adc16c562a",
+    "AXIOM6_NATIVE_ST_PLC_PRG.png": "6813234c1457ec785aa1de9479bd3554da9ccf6eb8f4dea26e6051d455e0e6ad"
+  },
+  "native_ST": "offline editor",
+  "native_HMI_Design": "offline designer",
+  "native_HMI_Live": "online actual state and populated measurements",
+  "video": "real Blender UI screenshots at original elapsed timing, no synthetic interpolation, silent"
+}

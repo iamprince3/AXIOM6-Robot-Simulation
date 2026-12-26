@@ -1,0 +1,37 @@
+PASS Built-in isolated virtual target observed True expected True
+Native state run
+PASS Native stopped default observed [0.0, False] expected [0, False]
+PASS Initial six joints observed [0.0, 20.0, 60.0, 0.0, -30.0, 0.0] expected [0, 20, 60, 0, -30, 0]
+PASS Independent initial FK position observed [0.61123732723528279, 0.0, 1.2551110296335199] expected [0.6112373272352829, 0.0, 1.2551110296335197]
+FAIL Heartbeat frame stream updates observed 2 expected >2
+PASS 6R FK-IK roundtrip pose 1 observed [True, 0.0, 1.7075472925031877e-06, 0.0] expected [True, '<=0.0005 m', '<=0.05 deg', 0]
+PASS Cartesian command 1 endpoint and branch observed {'fault': 0.0, 'q': [20.000000000008228, 14.999999999569804, 55.000000000580862, 9.9999999999181206, -24.999999999907256, 40.00000000048162], 'tcp': [0.69460227390200013, 0.27961117791300005, 1.18884125949]} expected {'q': [20, 15, 55, 10, -25, 40], 'tcp': [0.6946022739020945, 0.27961117791311701, 1.1888412594940487]}
+PASS 6R FK-IK roundtrip pose 2 observed [True, 7.8504622934188758e-17, 0.0, 0.0] expected [True, '<=0.0005 m', '<=0.05 deg', 0]
+PASS Cartesian command 2 endpoint and branch observed {'fault': 0.0, 'q': [-34.999999999994714, 5.0000000004160938, 74.999999999501853, -20.000000000058535, -45.000000000113666, -29.999999999481147], 'tcp': [0.47587832166799982, -0.38045165860899988, 1.0710892646700003]} expected {'q': [-35, 5, 75, -20, -45, -30], 'tcp': [0.47587832166782079, -0.38045165860890412, 1.0710892646657086]}
+PASS 6R FK-IK roundtrip pose 3 observed [True, 5.5511151231257827e-17, 0.0, 0.0] expected [True, '<=0.0005 m', '<=0.05 deg', 0]
+PASS Cartesian command 3 endpoint and branch observed {'fault': 0.0, 'q': [55.000000000010722, 32.000000000004604, 48.000000000038774, 27.000000000041684, -19.999999999735888, 34.999999999553438], 'tcp': [0.27590708063900005, 0.51304006596500007, 1.3626886066399999]} expected {'q': [55, 32, 48, 27, -20, 35], 'tcp': [0.27590708063914271, 0.51304006596464524, 1.3626886066398656]}
+PASS 6R FK-IK roundtrip pose 4 observed [True, 0.0, 1.2074182697257333e-06, 0.0] expected [True, '<=0.0005 m', '<=0.05 deg', 0]
+PASS Cartesian command 4 endpoint and branch observed {'fault': 0.0, 'q': [-69.99999999997263, -11.999999999965667, 84.999999999953133, 50.000000000061746, -34.99999999998689, -50.000000000079091], 'tcp': [0.32817132526299997, -0.60809012950199992, 0.85751799086399993]} expected {'q': [-70, -12, 85, 50, -35, -50], 'tcp': [0.32817132526254006, -0.60809012950200314, 0.85751799086375291]}
+PASS 6R FK-IK roundtrip pose 5 observed [True, 2.3263411494723067e-16, 0.0, 0.0] expected [True, '<=0.0005 m', '<=0.05 deg', 0]
+PASS Cartesian command 5 endpoint and branch observed {'fault': 0.0, 'q': [9.9999999999790301, 45.000000000150941, 34.999999999685421, -35.000000000085791, -55.000000000142741, 75.000000000463132], 'tcp': [0.4087147217860001, 0.01861701233940001, 1.42790633361]} expected {'q': [10, 45, 35, -35, -55, 75], 'tcp': [0.40871472178582291, 0.018617012339443684, 1.4279063336090527]}
+PASS Quintic maximum native sampled axis rate observed 59.9986442407 expected <=60.1 deg/s
+PASS Out-of-workspace target rejected observed [103.0, [9.9999999999790301, 45.000000000150941, 34.999999999685421, -35.000000000085791, -55.000000000142741, 75.000000000463132]] expected [103, [9.9999999999790301, 45.000000000150941, 34.999999999685421, -35.000000000085791, -55.000000000142741, 75.000000000463132]]
+PASS Fault latch blocks start observed [103.0, False] expected [103, False]
+PASS Reset clears fault, no restart observed [0.0, False] expected [0, False]
+PASS Out-of-domain command rejected observed 101.0 expected 101
+PASS Base-axis singular target rejected observed 102.0 expected 102
+PASS Straight-arm singular target rejected observed 104.0 expected 104
+PASS Pause freezes all six joints observed [True, 30.0, [8.991381799862765, 42.478454499839764, 37.521545500013104, -31.469836299662806, -52.478454499832395, 67.435363499528563]] expected [True, 30, [8.991381799862765, 42.478454499839764, 37.521545500013104, -31.469836299662806, -52.478454499832395, 67.435363499528563]]
+PASS Resume yields actual new pose observed [False, [0.0, 20.0, 60.0, 0.0, -30.0, 0.0]] expected [False, 'position changes']
+PASS Home endpoint observed [0.0, 20.0, 60.0, 0.0, -30.0, 0.0] expected [0, 20, 60, 0, -30, 0]
+PASS Automatic start and motion observed [True, 2.0] expected [True, '>=2']
+PASS Simulated pick confirms gripper observed True expected True
+PASS Pick-place cycle counter observed [1.0, False] expected [1.0, False]
+PASS STOP holds robot observed [False, 0.0, [45.0, 19.919881141042737, 65.047570572505876, -15.0, -25.05007428684829, -5.0]] expected [False, 0, [45.0, 19.919881141042737, 65.047570572505876, -15.0, -25.05007428684829, -5.0]]
+PASS Injected gripper failure latches observed [201.0, False] expected [201, False]
+PASS Missing virtual part prevents grip observed [202.0, False] expected [202, False]
+PASS Safe final state observed [False, 0.0, False] expected [False, 0, False]
+PASS Coherent telemetry sequence observed 107 expected strictly increasing
+PASS Finite actual PLC positions observed 107 expected all finite
+Native simulator STOPPED
+Native simulator logged out

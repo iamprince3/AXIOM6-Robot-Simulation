@@ -1,0 +1,13 @@
+*.projectarchive
+*.project~
+*.opt
+*.~u
+*.bootinfo*
+*.compileinfo*
+*.precompilecache
+*.blend1
+Verification/live_pose.json
+Verification/live_pose.tmp
+Verification/STOP*.flag
+__pycache__/
+*.pyc

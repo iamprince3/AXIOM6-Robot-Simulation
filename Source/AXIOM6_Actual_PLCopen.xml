@@ -1,0 +1,1953 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0200">
+  <fileHeader companyName="" productName="CODESYS" productVersion="CODESYS V3.5 SP22 Patch 5" creationDateTime="2026-12-26T08:05:46.7053179" />
+  <contentHeader name="AXIOM6.project" modificationDateTime="2026-12-26T08:00:03.6038577">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="1" y="1" />
+      </fbd>
+      <ld>
+        <scaling x="1" y="1" />
+      </ld>
+      <sfc>
+        <scaling x="1" y="1" />
+      </sfc>
+    </coordinateInfo>
+    <addData>
+      <data name="http://www.3s-software.com/plcopenxml/projectinformation" handleUnknown="implementation">
+        <ProjectInformation />
+      </data>
+    </addData>
+  </contentHeader>
+  <types>
+    <dataTypes />
+    <pous>
+      <pou name="PLC_PRG" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="fk">
+              <type>
+                <derived name="FB_Forward" />
+              </type>
+            </variable>
+            <variable name="tfk">
+              <type>
+                <derived name="FB_Forward" />
+              </type>
+            </variable>
+            <variable name="checkfk">
+              <type>
+                <derived name="FB_Forward" />
+              </type>
+            </variable>
+            <variable name="ik">
+              <type>
+                <derived name="FB_Inverse" />
+              </type>
+            </variable>
+            <variable name="tik">
+              <type>
+                <derived name="FB_Inverse" />
+              </type>
+            </variable>
+            <variable name="q0">
+              <type>
+                <array>
+                  <dimension lower="1" upper="6" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="qold">
+              <type>
+                <array>
+                  <dimension lower="1" upper="6" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="checkq">
+              <type>
+                <array>
+                  <dimension lower="1" upper="6" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="points">
+              <type>
+                <array>
+                  <dimension lower="1" upper="7" />
+                  <dimension lower="1" upper="6" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+              <initialValue>
+                <arrayValue>
+                  <value>
+                    <simpleValue value="0.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="20.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="60.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="0.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-30.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="0.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-45.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="65.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="15.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-30.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="5.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-45.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-15.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="85.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="15.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-50.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="5.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-45.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="65.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="15.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-30.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="5.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="45.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="20.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="65.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-15.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-25.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-5.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="45.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-12.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="84.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-15.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-45.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-5.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="45.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="20.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="65.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-15.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-25.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="-5.0" />
+                  </value>
+                </arrayValue>
+              </initialValue>
+            </variable>
+            <variable name="i">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="j">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="k">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="t">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="duration">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="delta">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="maxDelta">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="u">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="blendFactor">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="err">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="request">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">PROGRAM PLC_PRG
+VAR
+    fk,tfk,checkfk : FB_Forward;
+    ik,tik : FB_Inverse;
+    q0,qold,checkq : ARRAY[1..6] OF LREAL;
+    points : ARRAY[1..7,1..6] OF LREAL := [0.0,20.0,60.0,0.0,-30.0,0.0,
+      -45.0,10.0,65.0,15.0,-30.0,5.0,
+      -45.0,-15.0,85.0,15.0,-50.0,5.0,
+      -45.0,10.0,65.0,15.0,-30.0,5.0,
+      45.0,20.0,65.0,-15.0,-25.0,-5.0,
+      45.0,-12.0,84.0,-15.0,-45.0,-5.0,
+      45.0,20.0,65.0,-15.0,-25.0,-5.0];
+    i,j,k : INT;
+    t,duration,delta,maxDelta,u,blendFactor,err : LREAL;
+    request : BOOL;
+END_VAR
+VAR CONSTANT
+    stepSeconds : LREAL := 0.02;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+          <localVars constant="true">
+            <variable name="stepSeconds">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.02" />
+              </initialValue>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">PROGRAM PLC_PRG
+VAR
+    fk,tfk,checkfk : FB_Forward;
+    ik,tik : FB_Inverse;
+    q0,qold,checkq : ARRAY[1..6] OF LREAL;
+    points : ARRAY[1..7,1..6] OF LREAL := [0.0,20.0,60.0,0.0,-30.0,0.0,
+      -45.0,10.0,65.0,15.0,-30.0,5.0,
+      -45.0,-15.0,85.0,15.0,-50.0,5.0,
+      -45.0,10.0,65.0,15.0,-30.0,5.0,
+      45.0,20.0,65.0,-15.0,-25.0,-5.0,
+      45.0,-12.0,84.0,-15.0,-45.0,-5.0,
+      45.0,20.0,65.0,-15.0,-25.0,-5.0];
+    i,j,k : INT;
+    t,duration,delta,maxDelta,u,blendFactor,err : LREAL;
+    request : BOOL;
+END_VAR
+VAR CONSTANT
+    stepSeconds : LREAL := 0.02;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml xmlns="http://www.w3.org/1999/xhtml">(* Virtual-only software controller; no physical axis/fieldbus mapping. *)
+GVL_Robot.Seq:=GVL_Robot.Seq+1;
+GVL_Robot.PartPlaced:=FALSE;
+request:=FALSE;
+FOR i:=1 TO 6 DO qold[i]:=GVL_Robot.Joint[i]; END_FOR;
+IF GVL_Robot.Reset THEN
+    GVL_Robot.State:=0; GVL_Robot.Active:=FALSE; GVL_Robot.Paused:=FALSE;
+    GVL_Robot.Fault:=0; GVL_Robot.Gripped:=FALSE; GVL_Robot.Phase:=0; GVL_Robot.Progress:=0;
+    GVL_Robot.Start:=FALSE; GVL_Robot.Home:=FALSE; GVL_Robot.MoveCartesian:=FALSE;
+ELSIF GVL_Robot.Stop THEN
+    GVL_Robot.State:=0; GVL_Robot.Active:=FALSE; GVL_Robot.Paused:=FALSE;
+    GVL_Robot.Start:=FALSE; GVL_Robot.Home:=FALSE; GVL_Robot.MoveCartesian:=FALSE;
+ELSIF GVL_Robot.Fault&lt;&gt;0 THEN
+    GVL_Robot.State:=90; GVL_Robot.Active:=FALSE; GVL_Robot.Paused:=FALSE;
+ELSIF GVL_Robot.Active AND GVL_Robot.SimGripperFault THEN
+    GVL_Robot.Fault:=201;
+ELSIF GVL_Robot.Pause AND GVL_Robot.Active THEN
+    GVL_Robot.Paused:=TRUE;
+ELSIF GVL_Robot.Resume AND GVL_Robot.Active THEN
+    GVL_Robot.Paused:=FALSE;
+ELSIF NOT GVL_Robot.Active THEN
+    IF GVL_Robot.Home THEN
+        GVL_Robot.Phase:=0;
+        FOR i:=1 TO 6 DO GVL_Robot.Target[i]:=points[1,i]; END_FOR;
+        request:=TRUE;
+    ELSIF GVL_Robot.MoveCartesian THEN
+        ik(x:=GVL_Robot.CommandX,y:=GVL_Robot.CommandY,z:=GVL_Robot.CommandZ,yaw:=GVL_Robot.CommandYaw,pitch:=GVL_Robot.CommandPitch,roll:=GVL_Robot.CommandRoll);
+        GVL_Robot.IKValid:=ik.valid; GVL_Robot.IKFault:=ik.fault;
+        IF ik.valid THEN
+            GVL_Robot.Phase:=-1;
+            GVL_Robot.Target:=ik.q; request:=TRUE;
+        ELSE GVL_Robot.Fault:=ik.fault;
+        END_IF;
+    ELSIF GVL_Robot.Start AND GVL_Robot.AutoMode THEN
+        GVL_Robot.Phase:=2; GVL_Robot.Gripped:=FALSE;
+        FOR i:=1 TO 6 DO GVL_Robot.Target[i]:=points[2,i]; END_FOR;
+        request:=TRUE;
+    END_IF;
+END_IF;
+IF GVL_Robot.Active AND NOT GVL_Robot.Paused AND NOT GVL_Robot.Stop AND NOT GVL_Robot.Reset AND GVL_Robot.Fault=0 THEN
+ t:=MIN(t+stepSeconds,duration);
+ u:=t/duration; blendFactor:=10*u*u*u-15*u*u*u*u+6*u*u*u*u*u;
+ FOR i:=1 TO 6 DO GVL_Robot.Joint[i]:=q0[i]+(GVL_Robot.Target[i]-q0[i])*blendFactor; END_FOR;
+ GVL_Robot.Progress:=u;
+ IF t&gt;=duration THEN
+    GVL_Robot.Joint:=GVL_Robot.Target;
+    IF GVL_Robot.Phase&lt;=0 THEN GVL_Robot.Active:=FALSE; GVL_Robot.State:=10;
+    ELSIF GVL_Robot.Phase=3 AND GVL_Robot.SimPartMissing THEN GVL_Robot.Fault:=202;
+    ELSE
+       IF GVL_Robot.Phase=3 THEN GVL_Robot.Gripped:=TRUE; END_IF;
+       IF GVL_Robot.Phase=6 THEN
+          GVL_Robot.Gripped:=FALSE; GVL_Robot.PartPlaced:=TRUE; GVL_Robot.Cycles:=GVL_Robot.Cycles+1;
+       END_IF;
+       IF GVL_Robot.Phase=7 THEN GVL_Robot.Phase:=2; ELSE GVL_Robot.Phase:=GVL_Robot.Phase+1; END_IF;
+       FOR i:=1 TO 6 DO GVL_Robot.Target[i]:=points[GVL_Robot.Phase,i]; END_FOR;
+       request:=TRUE;
+    END_IF;
+ END_IF;
+END_IF;
+IF request AND GVL_Robot.Fault=0 THEN
+ q0:=GVL_Robot.Joint; maxDelta:=0;
+ FOR i:=1 TO 6 DO maxDelta:=MAX(maxDelta,ABS(GVL_Robot.Target[i]-q0[i])); END_FOR;
+ (* Peak speed = 1.875*delta/T, peak acceleration approx 5.774*delta/T^2. *)
+ duration:=MAX(0.5,MAX(1.875*maxDelta/60.0,SQRT(5.774*maxDelta/120.0)));
+ t:=0; GVL_Robot.Progress:=0; GVL_Robot.MoveTime:=duration;
+ GVL_Robot.Active:=TRUE; GVL_Robot.Paused:=FALSE; GVL_Robot.State:=20;
+END_IF;
+IF GVL_Robot.Fault&lt;&gt;0 THEN GVL_Robot.Active:=FALSE; GVL_Robot.State:=90; END_IF;
+IF GVL_Robot.Paused THEN GVL_Robot.State:=30; ELSIF GVL_Robot.Active THEN GVL_Robot.State:=20; END_IF;
+GVL_Robot.MaxSpeed:=0;
+FOR i:=1 TO 6 DO
+ GVL_Robot.Velocity[i]:=(GVL_Robot.Joint[i]-qold[i])/stepSeconds;
+ GVL_Robot.MaxSpeed:=MAX(GVL_Robot.MaxSpeed,ABS(GVL_Robot.Velocity[i]));
+END_FOR;
+fk(q:=GVL_Robot.Joint);
+GVL_Robot.TCPX:=fk.x; GVL_Robot.TCPY:=fk.y; GVL_Robot.TCPZ:=fk.z;
+GVL_Robot.Yaw:=fk.yaw; GVL_Robot.Pitch:=fk.pitch; GVL_Robot.Roll:=fk.roll;
+GVL_Robot.ElbowX:=fk.elbow_x; GVL_Robot.ElbowY:=fk.elbow_y; GVL_Robot.ElbowZ:=fk.elbow_z;
+GVL_Robot.WristX:=fk.wrist_x; GVL_Robot.WristY:=fk.wrist_y; GVL_Robot.WristZ:=fk.wrist_z;
+tfk(q:=GVL_Robot.Target);
+GVL_Robot.PositionError:=SQRT(EXPT(fk.x-tfk.x,2)+EXPT(fk.y-tfk.y,2)+EXPT(fk.z-tfk.z,2));
+err:=0;
+FOR j:=1 TO 3 DO FOR k:=1 TO 3 DO err:=err+fk.RotMat[j,k]*tfk.RotMat[j,k]; END_FOR; END_FOR;
+GVL_Robot.OrientationError:=ACOS(LIMIT(-1.0,(err-1.0)/2.0,1.0))/0.017453292519943295;
+(* Independent commissioning request tests analytic FK/IK without moving cell *)
+IF GVL_Robot.TestExecute THEN
+ tfk(q:=GVL_Robot.TestQ);
+ tik(x:=tfk.x,y:=tfk.y,z:=tfk.z,yaw:=tfk.yaw,pitch:=tfk.pitch,roll:=tfk.roll);
+ GVL_Robot.TestValid:=tik.valid; GVL_Robot.TestFault:=tik.fault; GVL_Robot.TestIK:=tik.q;
+ IF tik.valid THEN
+  checkfk(q:=tik.q);
+  GVL_Robot.TestPosError:=SQRT(EXPT(checkfk.x-tfk.x,2)+EXPT(checkfk.y-tfk.y,2)+EXPT(checkfk.z-tfk.z,2));
+  err:=0;
+  FOR j:=1 TO 3 DO FOR k:=1 TO 3 DO err:=err+checkfk.RotMat[j,k]*tfk.RotMat[j,k]; END_FOR; END_FOR;
+  GVL_Robot.TestRotError:=ACOS(LIMIT(-1.0,(err-1.0)/2.0,1.0))/0.017453292519943295;
+ ELSE GVL_Robot.TestPosError:=-1; GVL_Robot.TestRotError:=-1;
+ END_IF;
+END_IF;
+GVL_Robot.Start:=FALSE; GVL_Robot.Stop:=FALSE; GVL_Robot.Reset:=FALSE; GVL_Robot.Pause:=FALSE;
+GVL_Robot.Resume:=FALSE; GVL_Robot.Home:=FALSE; GVL_Robot.MoveCartesian:=FALSE; GVL_Robot.TestExecute:=FALSE;
+
+(* 100 ms coherent read-only observer frame, begin/end sequence guard *)
+IF GVL_Robot.Seq MOD 5 = 0 THEN
+ GVL_Robot.SnapBegin:=GVL_Robot.Seq;
+ GVL_Robot.SnapJoint:=GVL_Robot.Joint;
+ GVL_Robot.SnapX:=GVL_Robot.TCPX; GVL_Robot.SnapY:=GVL_Robot.TCPY; GVL_Robot.SnapZ:=GVL_Robot.TCPZ;
+ GVL_Robot.SnapYaw:=GVL_Robot.Yaw; GVL_Robot.SnapPitch:=GVL_Robot.Pitch; GVL_Robot.SnapRoll:=GVL_Robot.Roll;
+ GVL_Robot.SnapSpeed:=GVL_Robot.MaxSpeed; GVL_Robot.SnapState:=GVL_Robot.State; GVL_Robot.SnapPhase:=GVL_Robot.Phase;
+ GVL_Robot.SnapFault:=GVL_Robot.Fault; GVL_Robot.SnapCycles:=GVL_Robot.Cycles; GVL_Robot.SnapGripped:=GVL_Robot.Gripped;GVL_Robot.SnapActive:=GVL_Robot.Active;
+ GVL_Robot.PacketJoint:=UDINT_TO_STRING(GVL_Robot.SnapBegin);
+ GVL_Robot.PacketJoint:=CONCAT(CONCAT(GVL_Robot.PacketJoint,'|'),LREAL_TO_STRING(GVL_Robot.SnapJoint[1]));
+ GVL_Robot.PacketJoint:=CONCAT(CONCAT(GVL_Robot.PacketJoint,'|'),LREAL_TO_STRING(GVL_Robot.SnapJoint[2]));
+ GVL_Robot.PacketJoint:=CONCAT(CONCAT(GVL_Robot.PacketJoint,'|'),LREAL_TO_STRING(GVL_Robot.SnapJoint[3]));
+ GVL_Robot.PacketJoint:=CONCAT(CONCAT(GVL_Robot.PacketJoint,'|'),LREAL_TO_STRING(GVL_Robot.SnapJoint[4]));
+ GVL_Robot.PacketJoint:=CONCAT(CONCAT(GVL_Robot.PacketJoint,'|'),LREAL_TO_STRING(GVL_Robot.SnapJoint[5]));
+ GVL_Robot.PacketJoint:=CONCAT(CONCAT(GVL_Robot.PacketJoint,'|'),LREAL_TO_STRING(GVL_Robot.SnapJoint[6]));
+ GVL_Robot.PacketPose:=UDINT_TO_STRING(GVL_Robot.SnapBegin);
+ GVL_Robot.PacketPose:=CONCAT(CONCAT(GVL_Robot.PacketPose,'|'),LREAL_TO_STRING(GVL_Robot.SnapX));
+ GVL_Robot.PacketPose:=CONCAT(CONCAT(GVL_Robot.PacketPose,'|'),LREAL_TO_STRING(GVL_Robot.SnapY));
+ GVL_Robot.PacketPose:=CONCAT(CONCAT(GVL_Robot.PacketPose,'|'),LREAL_TO_STRING(GVL_Robot.SnapZ));
+ GVL_Robot.PacketPose:=CONCAT(CONCAT(GVL_Robot.PacketPose,'|'),LREAL_TO_STRING(GVL_Robot.SnapYaw));
+ GVL_Robot.PacketPose:=CONCAT(CONCAT(GVL_Robot.PacketPose,'|'),LREAL_TO_STRING(GVL_Robot.SnapPitch));
+ GVL_Robot.PacketPose:=CONCAT(CONCAT(GVL_Robot.PacketPose,'|'),LREAL_TO_STRING(GVL_Robot.SnapRoll));
+ GVL_Robot.PacketStatus:=UDINT_TO_STRING(GVL_Robot.SnapBegin);
+ GVL_Robot.PacketStatus:=CONCAT(CONCAT(GVL_Robot.PacketStatus,'|'),LREAL_TO_STRING(GVL_Robot.SnapSpeed));
+ GVL_Robot.PacketStatus:=CONCAT(CONCAT(GVL_Robot.PacketStatus,'|'),INT_TO_STRING(GVL_Robot.SnapState));
+ GVL_Robot.PacketStatus:=CONCAT(CONCAT(GVL_Robot.PacketStatus,'|'),INT_TO_STRING(GVL_Robot.SnapPhase));
+ GVL_Robot.PacketStatus:=CONCAT(CONCAT(GVL_Robot.PacketStatus,'|'),INT_TO_STRING(GVL_Robot.SnapFault));
+ GVL_Robot.PacketStatus:=CONCAT(CONCAT(GVL_Robot.PacketStatus,'|'),UDINT_TO_STRING(GVL_Robot.SnapCycles));
+ GVL_Robot.PacketStatus:=CONCAT(CONCAT(GVL_Robot.PacketStatus,'|'),BOOL_TO_STRING(GVL_Robot.SnapGripped));
+ GVL_Robot.PacketStatus:=CONCAT(CONCAT(GVL_Robot.PacketStatus,'|'),BOOL_TO_STRING(GVL_Robot.SnapActive));
+ GVL_Robot.SnapEnd:=GVL_Robot.SnapBegin;
+END_IF;
+
+</xhtml>
+          </ST>
+        </body>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+            <InterfaceAsPlainText>
+              <xhtml xmlns="http://www.w3.org/1999/xhtml">PROGRAM PLC_PRG
+VAR
+    fk,tfk,checkfk : FB_Forward;
+    ik,tik : FB_Inverse;
+    q0,qold,checkq : ARRAY[1..6] OF LREAL;
+    points : ARRAY[1..7,1..6] OF LREAL := [0.0,20.0,60.0,0.0,-30.0,0.0,
+      -45.0,10.0,65.0,15.0,-30.0,5.0,
+      -45.0,-15.0,85.0,15.0,-50.0,5.0,
+      -45.0,10.0,65.0,15.0,-30.0,5.0,
+      45.0,20.0,65.0,-15.0,-25.0,-5.0,
+      45.0,-12.0,84.0,-15.0,-45.0,-5.0,
+      45.0,20.0,65.0,-15.0,-25.0,-5.0];
+    i,j,k : INT;
+    t,duration,delta,maxDelta,u,blendFactor,err : LREAL;
+    request : BOOL;
+END_VAR
+VAR CONSTANT
+    stepSeconds : LREAL := 0.02;
+END_VAR
+
+</xhtml>
+            </InterfaceAsPlainText>
+          </data>
+        </addData>
+      </pou>
+      <pou name="F_Atan2" pouType="function">
+        <interface>
+          <returnType>
+            <LREAL />
+          </returnType>
+          <inputVars>
+            <variable name="y">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="x">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION F_Atan2 : LREAL
+VAR_INPUT
+    y : LREAL;
+    x : LREAL;
+END_VAR
+VAR CONSTANT
+    pi : LREAL := 3.141592653589793;
+    eps : LREAL := 0.000000001;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </inputVars>
+          <localVars constant="true">
+            <variable name="pi">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="3.1415926535897931" />
+              </initialValue>
+            </variable>
+            <variable name="eps">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="1E-09" />
+              </initialValue>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION F_Atan2 : LREAL
+VAR_INPUT
+    y : LREAL;
+    x : LREAL;
+END_VAR
+VAR CONSTANT
+    pi : LREAL := 3.141592653589793;
+    eps : LREAL := 0.000000001;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml xmlns="http://www.w3.org/1999/xhtml">IF ABS(x) &lt; eps THEN
+    IF y &gt; eps THEN F_Atan2 := pi/2.0;
+    ELSIF y &lt; -eps THEN F_Atan2 := -pi/2.0;
+    ELSE F_Atan2 := 0.0; END_IF;
+ELSE
+    F_Atan2 := ATAN(y/x);
+    IF x &lt; 0.0 THEN
+        IF y &gt;= 0.0 THEN F_Atan2 := F_Atan2 + pi;
+        ELSE F_Atan2 := F_Atan2 - pi; END_IF;
+    END_IF;
+END_IF;
+
+</xhtml>
+          </ST>
+        </body>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+            <InterfaceAsPlainText>
+              <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION F_Atan2 : LREAL
+VAR_INPUT
+    y : LREAL;
+    x : LREAL;
+END_VAR
+VAR CONSTANT
+    pi : LREAL := 3.141592653589793;
+    eps : LREAL := 0.000000001;
+END_VAR
+
+</xhtml>
+            </InterfaceAsPlainText>
+          </data>
+        </addData>
+      </pou>
+      <pou name="FB_Forward" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="q">
+              <type>
+                <array>
+                  <dimension lower="1" upper="6" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Forward
+VAR_INPUT
+    q : ARRAY[1..6] OF LREAL;
+END_VAR
+VAR_OUTPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+    RotMat : ARRAY[1..3,1..3] OF LREAL;
+    wrist_x,wrist_y,wrist_z,elbow_x,elbow_y,elbow_z : LREAL;
+    orientationSingular : BOOL;
+END_VAR
+VAR
+    a,b,c,d,e,f,rho,ang : LREAL;
+    A03,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </inputVars>
+          <outputVars>
+            <variable name="x">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="y">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="z">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="yaw">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="pitch">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="roll">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="RotMat">
+              <type>
+                <array>
+                  <dimension lower="1" upper="3" />
+                  <dimension lower="1" upper="3" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="wrist_x">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="wrist_y">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="wrist_z">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="elbow_x">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="elbow_y">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="elbow_z">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="orientationSingular">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Forward
+VAR_INPUT
+    q : ARRAY[1..6] OF LREAL;
+END_VAR
+VAR_OUTPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+    RotMat : ARRAY[1..3,1..3] OF LREAL;
+    wrist_x,wrist_y,wrist_z,elbow_x,elbow_y,elbow_z : LREAL;
+    orientationSingular : BOOL;
+END_VAR
+VAR
+    a,b,c,d,e,f,rho,ang : LREAL;
+    A03,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </outputVars>
+          <localVars>
+            <variable name="a">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="b">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="c">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="d">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="e">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="f">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="rho">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="ang">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="A03">
+              <type>
+                <array>
+                  <dimension lower="1" upper="3" />
+                  <dimension lower="1" upper="3" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="W">
+              <type>
+                <array>
+                  <dimension lower="1" upper="3" />
+                  <dimension lower="1" upper="3" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="i">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="j">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="k">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Forward
+VAR_INPUT
+    q : ARRAY[1..6] OF LREAL;
+END_VAR
+VAR_OUTPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+    RotMat : ARRAY[1..3,1..3] OF LREAL;
+    wrist_x,wrist_y,wrist_z,elbow_x,elbow_y,elbow_z : LREAL;
+    orientationSingular : BOOL;
+END_VAR
+VAR
+    a,b,c,d,e,f,rho,ang : LREAL;
+    A03,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+          <localVars constant="true">
+            <variable name="deg">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.017453292519943295" />
+              </initialValue>
+            </variable>
+            <variable name="h">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.42" />
+              </initialValue>
+            </variable>
+            <variable name="l1">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.62" />
+              </initialValue>
+            </variable>
+            <variable name="l2">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.48" />
+              </initialValue>
+            </variable>
+            <variable name="tool">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.16" />
+              </initialValue>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Forward
+VAR_INPUT
+    q : ARRAY[1..6] OF LREAL;
+END_VAR
+VAR_OUTPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+    RotMat : ARRAY[1..3,1..3] OF LREAL;
+    wrist_x,wrist_y,wrist_z,elbow_x,elbow_y,elbow_z : LREAL;
+    orientationSingular : BOOL;
+END_VAR
+VAR
+    a,b,c,d,e,f,rho,ang : LREAL;
+    A03,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml xmlns="http://www.w3.org/1999/xhtml">(* Joint chain: world Rz(q1), local Ry(-q2), local Ry(-q3), Rz(q4), Ry(q5), Rx(q6). *)
+a := q[1]*deg; b := q[2]*deg; c := q[3]*deg;
+d := q[4]*deg; e := q[5]*deg; f := q[6]*deg;
+ang := b+c;
+elbow_x := l1*COS(b)*COS(a);
+elbow_y := l1*COS(b)*SIN(a);
+elbow_z := h + l1*SIN(b);
+rho := l1*COS(b)+l2*COS(ang);
+wrist_x := rho*COS(a); wrist_y := rho*SIN(a);
+wrist_z := h+l1*SIN(b)+l2*SIN(ang);
+A03[1,1]:=COS(a)*COS(ang); A03[1,2]:=-SIN(a); A03[1,3]:=-COS(a)*SIN(ang);
+A03[2,1]:=SIN(a)*COS(ang); A03[2,2]:= COS(a); A03[2,3]:=-SIN(a)*SIN(ang);
+A03[3,1]:=SIN(ang); A03[3,2]:=0; A03[3,3]:=COS(ang);
+W[1,1]:=COS(d)*COS(e); W[1,2]:=COS(d)*SIN(e)*SIN(f)-SIN(d)*COS(f); W[1,3]:=COS(d)*SIN(e)*COS(f)+SIN(d)*SIN(f);
+W[2,1]:=SIN(d)*COS(e); W[2,2]:=SIN(d)*SIN(e)*SIN(f)+COS(d)*COS(f); W[2,3]:=SIN(d)*SIN(e)*COS(f)-COS(d)*SIN(f);
+W[3,1]:=-SIN(e); W[3,2]:=COS(e)*SIN(f); W[3,3]:=COS(e)*COS(f);
+FOR i:=1 TO 3 DO
+ FOR j:=1 TO 3 DO
+  RotMat[i,j]:=0.0;
+  FOR k:=1 TO 3 DO RotMat[i,j]:=RotMat[i,j]+A03[i,k]*W[k,j]; END_FOR;
+ END_FOR;
+END_FOR;
+x:=wrist_x+tool*RotMat[1,1]; y:=wrist_y+tool*RotMat[2,1]; z:=wrist_z+tool*RotMat[3,1];
+pitch:=ASIN(LIMIT(-1.0,-RotMat[3,1],1.0))/deg;
+orientationSingular:=ABS(COS(pitch*deg))&lt;0.000001;
+IF NOT orientationSingular THEN
+ yaw:=F_Atan2(y:=RotMat[2,1],x:=RotMat[1,1])/deg;
+ roll:=F_Atan2(y:=RotMat[3,2],x:=RotMat[3,3])/deg;
+ELSE
+ yaw:=F_Atan2(y:=-RotMat[1,2],x:=RotMat[2,2])/deg; roll:=0.0;
+END_IF;
+
+</xhtml>
+          </ST>
+        </body>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+            <InterfaceAsPlainText>
+              <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Forward
+VAR_INPUT
+    q : ARRAY[1..6] OF LREAL;
+END_VAR
+VAR_OUTPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+    RotMat : ARRAY[1..3,1..3] OF LREAL;
+    wrist_x,wrist_y,wrist_z,elbow_x,elbow_y,elbow_z : LREAL;
+    orientationSingular : BOOL;
+END_VAR
+VAR
+    a,b,c,d,e,f,rho,ang : LREAL;
+    A03,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+            </InterfaceAsPlainText>
+          </data>
+        </addData>
+      </pou>
+      <pou name="FB_Inverse" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="x">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="y">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="z">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="yaw">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="pitch">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="roll">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Inverse
+VAR_INPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+END_VAR
+VAR_OUTPUT
+    q : ARRAY[1..6] OF LREAL;
+    valid : BOOL;
+    fault : INT;
+END_VAR
+VAR
+    a,b,c,d,e,f,t,wX,wY,wZ,rho,zr,c3 : LREAL;
+    A03,RotMat,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </inputVars>
+          <outputVars>
+            <variable name="q">
+              <type>
+                <array>
+                  <dimension lower="1" upper="6" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="valid">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="fault">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Inverse
+VAR_INPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+END_VAR
+VAR_OUTPUT
+    q : ARRAY[1..6] OF LREAL;
+    valid : BOOL;
+    fault : INT;
+END_VAR
+VAR
+    a,b,c,d,e,f,t,wX,wY,wZ,rho,zr,c3 : LREAL;
+    A03,RotMat,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </outputVars>
+          <localVars>
+            <variable name="a">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="b">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="c">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="d">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="e">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="f">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="t">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="wX">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="wY">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="wZ">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="rho">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="zr">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="c3">
+              <type>
+                <LREAL />
+              </type>
+            </variable>
+            <variable name="A03">
+              <type>
+                <array>
+                  <dimension lower="1" upper="3" />
+                  <dimension lower="1" upper="3" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="RotMat">
+              <type>
+                <array>
+                  <dimension lower="1" upper="3" />
+                  <dimension lower="1" upper="3" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="W">
+              <type>
+                <array>
+                  <dimension lower="1" upper="3" />
+                  <dimension lower="1" upper="3" />
+                  <baseType>
+                    <LREAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="i">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="j">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="k">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Inverse
+VAR_INPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+END_VAR
+VAR_OUTPUT
+    q : ARRAY[1..6] OF LREAL;
+    valid : BOOL;
+    fault : INT;
+END_VAR
+VAR
+    a,b,c,d,e,f,t,wX,wY,wZ,rho,zr,c3 : LREAL;
+    A03,RotMat,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+          <localVars constant="true">
+            <variable name="deg">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.017453292519943295" />
+              </initialValue>
+            </variable>
+            <variable name="h">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.42" />
+              </initialValue>
+            </variable>
+            <variable name="l1">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.62" />
+              </initialValue>
+            </variable>
+            <variable name="l2">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.48" />
+              </initialValue>
+            </variable>
+            <variable name="tool">
+              <type>
+                <LREAL />
+              </type>
+              <initialValue>
+                <simpleValue value="0.16" />
+              </initialValue>
+            </variable>
+            <addData>
+              <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+                <InterfaceAsPlainText>
+                  <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Inverse
+VAR_INPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+END_VAR
+VAR_OUTPUT
+    q : ARRAY[1..6] OF LREAL;
+    valid : BOOL;
+    fault : INT;
+END_VAR
+VAR
+    a,b,c,d,e,f,t,wX,wY,wZ,rho,zr,c3 : LREAL;
+    A03,RotMat,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+                </InterfaceAsPlainText>
+              </data>
+            </addData>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml xmlns="http://www.w3.org/1999/xhtml">valid:=FALSE; fault:=0;
+(* Bounds also reject NaN via negated comparisons; infinity exceeds limits. *)
+IF NOT ((ABS(x)&lt;=2.0) AND (ABS(y)&lt;=2.0) AND (ABS(z)&lt;=2.0) AND (ABS(yaw)&lt;=180.0) AND (ABS(pitch)&lt;=90.0) AND (ABS(roll)&lt;=180.0)) THEN
+ fault:=101; RETURN;
+END_IF;
+d:=yaw*deg; e:=pitch*deg; f:=roll*deg;
+RotMat[1,1]:=COS(d)*COS(e); RotMat[1,2]:=COS(d)*SIN(e)*SIN(f)-SIN(d)*COS(f); RotMat[1,3]:=COS(d)*SIN(e)*COS(f)+SIN(d)*SIN(f);
+RotMat[2,1]:=SIN(d)*COS(e); RotMat[2,2]:=SIN(d)*SIN(e)*SIN(f)+COS(d)*COS(f); RotMat[2,3]:=SIN(d)*SIN(e)*COS(f)-COS(d)*SIN(f);
+RotMat[3,1]:=-SIN(e); RotMat[3,2]:=COS(e)*SIN(f); RotMat[3,3]:=COS(e)*COS(f);
+wX:=x-tool*RotMat[1,1]; wY:=y-tool*RotMat[2,1]; wZ:=z-tool*RotMat[3,1];
+rho:=SQRT(wX*wX+wY*wY); zr:=wZ-h;
+IF rho&lt;0.03 THEN fault:=102; RETURN; END_IF;
+c3:=(rho*rho+zr*zr-l1*l1-l2*l2)/(2.0*l1*l2);
+IF (c3&gt;1.0000001) OR (c3&lt; -1.0000001) THEN fault:=103; RETURN; END_IF;
+c:=ACOS(LIMIT(-1.0,c3,1.0));
+IF ABS(SIN(c))&lt;0.0005 THEN fault:=104; RETURN; END_IF;
+a:=F_Atan2(y:=wY,x:=wX);
+b:=F_Atan2(y:=zr,x:=rho)-F_Atan2(y:=l2*SIN(c),x:=l1+l2*COS(c));
+q[1]:=a/deg; q[2]:=b/deg; q[3]:=c/deg; t:=b+c;
+A03[1,1]:=COS(a)*COS(t); A03[1,2]:=-SIN(a); A03[1,3]:=-COS(a)*SIN(t);
+A03[2,1]:=SIN(a)*COS(t); A03[2,2]:= COS(a); A03[2,3]:=-SIN(a)*SIN(t);
+A03[3,1]:=SIN(t); A03[3,2]:=0; A03[3,3]:=COS(t);
+FOR i:=1 TO 3 DO
+ FOR j:=1 TO 3 DO
+  W[i,j]:=0;
+  FOR k:=1 TO 3 DO W[i,j]:=W[i,j]+A03[k,i]*RotMat[k,j]; END_FOR;
+ END_FOR;
+END_FOR;
+e:=ASIN(LIMIT(-1.0,-W[3,1],1.0));
+IF ABS(COS(e))&lt;0.0001 THEN fault:=105; RETURN; END_IF;
+q[4]:=F_Atan2(y:=W[2,1],x:=W[1,1])/deg;
+q[5]:=e/deg; q[6]:=F_Atan2(y:=W[3,2],x:=W[3,3])/deg;
+IF (ABS(q[1])&gt;170.0) OR (q[2]&lt; -95.0) OR (q[2]&gt;100.0) OR (q[3]&lt;2.0) OR (q[3]&gt;155.0) OR (ABS(q[4])&gt;180.0) OR (ABS(q[5])&gt;85.0) OR (ABS(q[6])&gt;180.0) THEN
+ fault:=106; RETURN;
+END_IF;
+valid:=TRUE;
+
+</xhtml>
+          </ST>
+        </body>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+            <InterfaceAsPlainText>
+              <xhtml xmlns="http://www.w3.org/1999/xhtml">FUNCTION_BLOCK FB_Inverse
+VAR_INPUT
+    x,y,z,yaw,pitch,roll : LREAL;
+END_VAR
+VAR_OUTPUT
+    q : ARRAY[1..6] OF LREAL;
+    valid : BOOL;
+    fault : INT;
+END_VAR
+VAR
+    a,b,c,d,e,f,t,wX,wY,wZ,rho,zr,c3 : LREAL;
+    A03,RotMat,W : ARRAY[1..3,1..3] OF LREAL;
+    i,j,k : INT;
+END_VAR
+VAR CONSTANT
+    deg : LREAL := 0.017453292519943295;
+    h : LREAL := 0.42;
+    l1 : LREAL := 0.62;
+    l2 : LREAL := 0.48;
+    tool : LREAL := 0.16;
+END_VAR
+
+</xhtml>
+            </InterfaceAsPlainText>
+          </data>
+        </addData>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations />
+  </instances>
+  <addData>
+    <data name="http://www.3s-software.com/plcopenxml/globalvars" handleUnknown="implementation">
+      <globalVars name="GVL_Robot">
+        <variable name="Start">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="Stop">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="Reset">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="Pause">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="Resume">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="MoveCartesian">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="Home">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="SimPartMissing">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="SimGripperFault">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="AutoMode">
+          <type>
+            <BOOL />
+          </type>
+          <initialValue>
+            <simpleValue value="TRUE" />
+          </initialValue>
+        </variable>
+        <variable name="State">
+          <type>
+            <INT />
+          </type>
+          <initialValue>
+            <simpleValue value="0" />
+          </initialValue>
+        </variable>
+        <variable name="Phase">
+          <type>
+            <INT />
+          </type>
+          <initialValue>
+            <simpleValue value="0" />
+          </initialValue>
+        </variable>
+        <variable name="Fault">
+          <type>
+            <INT />
+          </type>
+          <initialValue>
+            <simpleValue value="0" />
+          </initialValue>
+        </variable>
+        <variable name="Active">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="Paused">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="Gripped">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="PartPlaced">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="IKValid">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="Seq">
+          <type>
+            <UDINT />
+          </type>
+          <initialValue>
+            <simpleValue value="0" />
+          </initialValue>
+        </variable>
+        <variable name="Cycles">
+          <type>
+            <UDINT />
+          </type>
+          <initialValue>
+            <simpleValue value="0" />
+          </initialValue>
+        </variable>
+        <variable name="Joint">
+          <type>
+            <array>
+              <dimension lower="1" upper="6" />
+              <baseType>
+                <LREAL />
+              </baseType>
+            </array>
+          </type>
+          <initialValue>
+            <arrayValue>
+              <value>
+                <simpleValue value="0.0" />
+              </value>
+              <value>
+                <simpleValue value="20.0" />
+              </value>
+              <value>
+                <simpleValue value="60.0" />
+              </value>
+              <value>
+                <simpleValue value="0.0" />
+              </value>
+              <value>
+                <simpleValue value="-30.0" />
+              </value>
+              <value>
+                <simpleValue value="0.0" />
+              </value>
+            </arrayValue>
+          </initialValue>
+        </variable>
+        <variable name="Target">
+          <type>
+            <array>
+              <dimension lower="1" upper="6" />
+              <baseType>
+                <LREAL />
+              </baseType>
+            </array>
+          </type>
+        </variable>
+        <variable name="Velocity">
+          <type>
+            <array>
+              <dimension lower="1" upper="6" />
+              <baseType>
+                <LREAL />
+              </baseType>
+            </array>
+          </type>
+        </variable>
+        <variable name="TCPX">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="TCPY">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="TCPZ">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="Yaw">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="Pitch">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="Roll">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="ElbowX">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="ElbowY">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="ElbowZ">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="WristX">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="WristY">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="WristZ">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="CommandX">
+          <type>
+            <LREAL />
+          </type>
+          <initialValue>
+            <simpleValue value="0.8" />
+          </initialValue>
+        </variable>
+        <variable name="CommandY">
+          <type>
+            <LREAL />
+          </type>
+          <initialValue>
+            <simpleValue value="0.1" />
+          </initialValue>
+        </variable>
+        <variable name="CommandZ">
+          <type>
+            <LREAL />
+          </type>
+          <initialValue>
+            <simpleValue value="0.85" />
+          </initialValue>
+        </variable>
+        <variable name="CommandYaw">
+          <type>
+            <LREAL />
+          </type>
+          <initialValue>
+            <simpleValue value="30.0" />
+          </initialValue>
+        </variable>
+        <variable name="CommandPitch">
+          <type>
+            <LREAL />
+          </type>
+          <initialValue>
+            <simpleValue value="-15.0" />
+          </initialValue>
+        </variable>
+        <variable name="CommandRoll">
+          <type>
+            <LREAL />
+          </type>
+          <initialValue>
+            <simpleValue value="10.0" />
+          </initialValue>
+        </variable>
+        <variable name="IKFault">
+          <type>
+            <INT />
+          </type>
+        </variable>
+        <variable name="PositionError">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="OrientationError">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="Progress">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="MoveTime">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="MaxSpeed">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="TestQ">
+          <type>
+            <array>
+              <dimension lower="1" upper="6" />
+              <baseType>
+                <LREAL />
+              </baseType>
+            </array>
+          </type>
+          <initialValue>
+            <arrayValue>
+              <value>
+                <simpleValue value="20.0" />
+              </value>
+              <value>
+                <simpleValue value="15.0" />
+              </value>
+              <value>
+                <simpleValue value="55.0" />
+              </value>
+              <value>
+                <simpleValue value="10.0" />
+              </value>
+              <value>
+                <simpleValue value="-25.0" />
+              </value>
+              <value>
+                <simpleValue value="40.0" />
+              </value>
+            </arrayValue>
+          </initialValue>
+        </variable>
+        <variable name="TestExecute">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="TestValid">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="TestFault">
+          <type>
+            <INT />
+          </type>
+        </variable>
+        <variable name="TestPosError">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="TestRotError">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="TestIK">
+          <type>
+            <array>
+              <dimension lower="1" upper="6" />
+              <baseType>
+                <LREAL />
+              </baseType>
+            </array>
+          </type>
+        </variable>
+        <variable name="SnapBegin">
+          <type>
+            <UDINT />
+          </type>
+        </variable>
+        <variable name="SnapEnd">
+          <type>
+            <UDINT />
+          </type>
+        </variable>
+        <variable name="SnapJoint">
+          <type>
+            <array>
+              <dimension lower="1" upper="6" />
+              <baseType>
+                <LREAL />
+              </baseType>
+            </array>
+          </type>
+        </variable>
+        <variable name="SnapX">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="SnapY">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="SnapZ">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="SnapYaw">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="SnapPitch">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="SnapRoll">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="SnapSpeed">
+          <type>
+            <LREAL />
+          </type>
+        </variable>
+        <variable name="SnapState">
+          <type>
+            <INT />
+          </type>
+        </variable>
+        <variable name="SnapPhase">
+          <type>
+            <INT />
+          </type>
+        </variable>
+        <variable name="SnapFault">
+          <type>
+            <INT />
+          </type>
+        </variable>
+        <variable name="SnapCycles">
+          <type>
+            <UDINT />
+          </type>
+        </variable>
+        <variable name="SnapGripped">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="SnapActive">
+          <type>
+            <BOOL />
+          </type>
+        </variable>
+        <variable name="PacketJoint">
+          <type>
+            <string length="255" />
+          </type>
+        </variable>
+        <variable name="PacketPose">
+          <type>
+            <string length="255" />
+          </type>
+        </variable>
+        <variable name="PacketStatus">
+          <type>
+            <string length="255" />
+          </type>
+        </variable>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation">
+            <InterfaceAsPlainText>
+              <xhtml xmlns="http://www.w3.org/1999/xhtml">VAR_GLOBAL
+    Start, Stop, Reset, Pause, Resume, MoveCartesian, Home : BOOL;
+    SimPartMissing, SimGripperFault : BOOL;
+    AutoMode : BOOL := TRUE;
+    State : INT := 0;
+    Phase : INT := 0;
+    Fault : INT := 0;
+    Active, Paused, Gripped, PartPlaced, IKValid : BOOL;
+    Seq, Cycles : UDINT := 0;
+    Joint : ARRAY[1..6] OF LREAL := [0.0, 20.0, 60.0, 0.0, -30.0, 0.0];
+    Target : ARRAY[1..6] OF LREAL;
+    Velocity : ARRAY[1..6] OF LREAL;
+    TCPX,TCPY,TCPZ,Yaw,Pitch,Roll : LREAL;
+    ElbowX,ElbowY,ElbowZ,WristX,WristY,WristZ : LREAL;
+    CommandX : LREAL := 0.80;
+    CommandY : LREAL := 0.10;
+    CommandZ : LREAL := 0.85;
+    CommandYaw : LREAL := 30.0;
+    CommandPitch : LREAL := -15.0;
+    CommandRoll : LREAL := 10.0;
+    IKFault : INT;
+    PositionError, OrientationError, Progress, MoveTime, MaxSpeed : LREAL;
+    TestQ : ARRAY[1..6] OF LREAL := [20.0,15.0,55.0,10.0,-25.0,40.0];
+    TestExecute : BOOL;
+    TestValid : BOOL;
+    TestFault : INT;
+    TestPosError, TestRotError : LREAL;
+    TestIK : ARRAY[1..6] OF LREAL;
+    SnapBegin,SnapEnd : UDINT;
+    SnapJoint : ARRAY[1..6] OF LREAL;
+    SnapX,SnapY,SnapZ,SnapYaw,SnapPitch,SnapRoll,SnapSpeed : LREAL;
+    SnapState,SnapPhase,SnapFault : INT;
+    SnapCycles : UDINT;
+    SnapGripped,SnapActive : BOOL;
+    PacketJoint,PacketPose,PacketStatus : STRING(255);
+END_VAR
+
+
+
+</xhtml>
+            </InterfaceAsPlainText>
+          </data>
+        </addData>
+      </globalVars>
+    </data>
+  </addData>
+</project>

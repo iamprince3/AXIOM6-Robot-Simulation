@@ -1,0 +1,60 @@
+{
+  "export": "AXIOM6_Actual_PLCopen.xml",
+  "sections": [
+    {
+      "section": "GVL_Robot \u2014 Declaration",
+      "native_lines": 36,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "899755b672e72b99901ce0ac90e2015a50ad367467f062f61455daf706b8f7a1"
+    },
+    {
+      "section": "F_Atan2 \u2014 Declaration",
+      "native_lines": 9,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "371e2ed62a3f92558452dd323a46836e22cdd2cfb53bb31724451e031fdffdba"
+    },
+    {
+      "section": "F_Atan2 \u2014 Structured Text implementation",
+      "native_lines": 11,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "14e32d726f8048b6e0be4648e8da4b945cb5f623eafbf617cc09221d46941cbf"
+    },
+    {
+      "section": "FB_Forward \u2014 Declaration",
+      "native_lines": 22,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "94e46cac879bf652c4324ee0b2b6a9248aa03a959074ea641d99d835ed70af0a"
+    },
+    {
+      "section": "FB_Forward \u2014 Structured Text implementation",
+      "native_lines": 31,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "1f5de9feba32ac03b9161c52d60e6d791f04694e6929380adf77ddd11bd16fc3"
+    },
+    {
+      "section": "FB_Inverse \u2014 Declaration",
+      "native_lines": 21,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "3cb1e531105c812180a71df54ae51057a963dcea8a97e055e12abfd5eb1d9175"
+    },
+    {
+      "section": "FB_Inverse \u2014 Structured Text implementation",
+      "native_lines": 36,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "99d88f644d3d1bdb8303f85b6fa3b9317ad3ce36197e5e1835568545793f1bc3"
+    },
+    {
+      "section": "PLC_PRG \u2014 Declaration",
+      "native_lines": 19,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "82285f09a2e163def0d9b16e079cb1fb7309be79f09d38289d499c6dd5e35fc7"
+    },
+    {
+      "section": "PLC_PRG \u2014 Structured Text implementation",
+      "native_lines": 133,
+      "exact_normalized_local_source_match": true,
+      "native_sha256": "1a3bb9e121b9d74793917b4250ac9f6520ed8d1bc625e76870367dce030ea21f"
+    }
+  ],
+  "total_lines": 318
+}

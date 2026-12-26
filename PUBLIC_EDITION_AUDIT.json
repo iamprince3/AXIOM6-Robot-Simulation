@@ -1,0 +1,13 @@
+{
+  "native_project_entries": 63,
+  "native_project_exact_sha256": "5f30ca30ece17192c05337766480cdf13fa388d39d7b7a09fe122fd4e7002984",
+  "archive_not_distributed": true,
+  "native_project_source_control": "Use=False; Host and Location empty",
+  "explicit_allowlist": true,
+  "secret_scan_flags": 0,
+  "project_zip_crc": "pass",
+  "verified_prior_blender_reopen_no_external_files": true,
+  "native_assertions_passed": 37,
+  "geometry_checks_passed": 163,
+  "public_copy_metadata_normalized": true
+}

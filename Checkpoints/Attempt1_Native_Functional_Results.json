@@ -1,0 +1,16 @@
+{
+  "failed": 0, 
+  "passed": 1, 
+  "frames": 0, 
+  "tests": [
+    {
+      "expected": true, 
+      "observed": "True", 
+      "name": "Built-in isolated virtual target", 
+      "passed": true, 
+      "id": "T01"
+    }
+  ], 
+  "session": "1312cb1f-0f63-40c2-a357-415c1144621a", 
+  "total": 1
+}

@@ -1,0 +1,23 @@
+PASS Built-in isolated virtual target observed True expected True
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\Verification\Run_Native_Tests.py", line 79, in <module>
+    tick(.6);w("Native state "+str(oa.application_state))
+  File "<PROJECT_ROOT>\Verification\Run_Native_Tests.py", line 48, in tick
+    frame(); time.sleep(.08)
+  File "<PROJECT_ROOT>\Verification\Run_Native_Tests.py", line 29, in frame
+    if int(num(vals[0]))!=int(num(vals[-1])):return None
+ValueError: Index was out of range. Must be non-negative and less than the size of the collection.
+
+Parameter name: index
+
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\Verification\Run_Native_Tests.py", line 140, in <module>
+    try:write({"Stop":True,"Start":False,"Home":False,"MoveCartesian":False});tick(.25);oa.stop();w("Native simulator STOPPED");oa.logout();w("Native simulator logged out")
+  File "<PROJECT_ROOT>\Verification\Run_Native_Tests.py", line 48, in tick
+    frame(); time.sleep(.08)
+  File "<PROJECT_ROOT>\Verification\Run_Native_Tests.py", line 29, in frame
+    if int(num(vals[0]))!=int(num(vals[-1])):return None
+ValueError: Index was out of range. Must be non-negative and less than the size of the collection.
+
+Parameter name: index
+

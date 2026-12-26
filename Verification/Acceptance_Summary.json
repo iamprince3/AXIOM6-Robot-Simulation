@@ -1,0 +1,21 @@
+{
+  "native_assertions": 37,
+  "native_pass": 37,
+  "native_fail": 0,
+  "native_frames": 161,
+  "gui_live_frames": 161,
+  "gui_unique_joint_poses": 131,
+  "gui_max_error_m": 2.0865175909200811e-07,
+  "gui_mean_sample_gap_s": 0.7194267123937607,
+  "gui_max_sample_gap_s": 4.302323341369629,
+  "final_headless_live_frames": 10,
+  "headless_stale_froze": true,
+  "geometry_validation": {
+    "total": 163,
+    "passes": 163,
+    "fails": 0,
+    "max_position_error_m": 2.0865175909200811e-07,
+    "max_orientation_error_deg": 0.03700937167982347
+  },
+  "peak_sampled_joint_speed_deg_s": 59.9637557788611
+}
