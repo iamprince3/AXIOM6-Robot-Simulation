@@ -96,3 +96,9 @@ MIT applies only to repository-authored source, artwork and documentation. CODES
 - [GitHub Markdown SOP and Mermaid sequence](Documentation/SOP_v1.0/AXIOM6_Technical_Report_and_SOP_v1.0.md)
 
 This new report consolidates the existing source, actual screenshots, engineering calculations, restore sequence, alarm handling, and historical 37/37 native acceptance including archive-object check. It does not repeat native runtime execution or claim physical commissioning. The original technical report, editable document, presentations, native artifacts, screenshots, and test evidence are retained unchanged.
+
+## Professional portfolio report and presentation
+
+- **AXIOM6**: [Professional report (9-page PDF)](Documentation/Professional/AXIOM6_Professional_Report.pdf) · [Professional presentation (10-slide PPTX)](Documentation/Professional/AXIOM6_Professional_Presentation.pptx)
+
+The concise professional edition uses original native CODESYS captures, engineering calculations, selected verified logic, historical test results, and documented implementation refinements. The PowerPoint includes standard fade slide transitions. Isolated simulation evidence only; the existing detailed commissioning documentation, screenshots, native sources and tests remain unchanged.
