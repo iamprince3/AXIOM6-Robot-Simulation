@@ -88,3 +88,11 @@ The public edition includes exact native .project, native export, authored ST, s
 
 ## Licensing
 MIT applies only to repository-authored source, artwork and documentation. CODESYS and Blender, their APIs and installed dependencies remain under respective vendor licenses.
+
+
+## Technical report and commissioning SOP (v1.0)
+
+- [15-page technical SOP PDF](Documentation/SOP_v1.0/AXIOM6_Technical_Report_and_SOP_v1.0.pdf)
+- [GitHub Markdown SOP and Mermaid sequence](Documentation/SOP_v1.0/AXIOM6_Technical_Report_and_SOP_v1.0.md)
+
+This new report consolidates the existing source, actual screenshots, engineering calculations, restore sequence, alarm handling, and historical 37/37 native acceptance including archive-object check. It does not repeat native runtime execution or claim physical commissioning. The original technical report, editable document, presentations, native artifacts, screenshots, and test evidence are retained unchanged.
