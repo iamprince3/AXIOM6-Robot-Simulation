@@ -102,3 +102,12 @@ This new report consolidates the existing source, actual screenshots, engineerin
 - **AXIOM6**: [Professional report (9-page PDF)](Documentation/Professional/AXIOM6_Professional_Report.pdf) · [Professional presentation (10-slide PPTX)](Documentation/Professional/AXIOM6_Professional_Presentation.pptx)
 
 The concise professional edition uses original native CODESYS captures, engineering calculations, selected verified logic, historical test results, and documented implementation refinements. The PowerPoint includes standard fade slide transitions. Isolated simulation evidence only; the existing detailed commissioning documentation, screenshots, native sources and tests remain unchanged.
+
+
+## Reproduction reference index
+
+Native ST and read-only Blender receiver; standalone model is offline.
+
+- Editable scene source: [Blender/AXIOM6_Cell_Final.blend](https://github.com/iamprince3/AXIOM6-Robot-Simulation/blob/4ccea28e10b23eb959391c1ba00bc592b1206a59/Blender/AXIOM6_Cell_Final.blend)
+- Tracked visual or source artifact: [Screenshots/AXIOM6_BLENDER_Live.png](https://github.com/iamprince3/AXIOM6-Robot-Simulation/blob/4ccea28e10b23eb959391c1ba00bc592b1206a59/Screenshots/AXIOM6_BLENDER_Live.png)
+- Tracked visual or source artifact: [Screenshots/AXIOM6_NATIVE_HMI_Design.png](https://github.com/iamprince3/AXIOM6-Robot-Simulation/blob/4ccea28e10b23eb959391c1ba00bc592b1206a59/Screenshots/AXIOM6_NATIVE_HMI_Design.png)
